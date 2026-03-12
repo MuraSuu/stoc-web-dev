@@ -49,11 +49,32 @@ h1 {
     grid-template-columns: 260px 1fr;
 }
 
-
-/*Por algum motivo adicionar isso faz que a grid fique do jeito que eu queria.*/
 .panel {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
     padding: var(--pad);
+}
+
+.control {
+    display: flex;
+    flex-direction: column;
+}
+
+.control-header {
+   display: flex;
+   justify-content: space-between;
+}
+
+.control-label {
+    font-size: 0.68rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.control-value {
+    font-size: 0.68rem;
+    color: var(--muted);
+    letter-spacing: 0.08em;
 }

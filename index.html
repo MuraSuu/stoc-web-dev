@@ -19,19 +19,39 @@
         <div class="layout-grid">
         <div class="panel"> <!--- Painel de controle com os sliders para controlar os parametros --->
                 <div class="control">
+                    <div class="control-header"> <!--- Tenho que colocar isso. Unico jeito de organizar o texto e numero em uma linha só. --->
+                        <span class="control-label"> μ (média de longo prazo) </span>
+                        <span class="control-value" id="mu-val"> 0.00 </span>
+                    </div>
                     <input type="range" id="mu" min="-2" max="2" step="0.1" value=0>
                 </div>
                 <div class="control">
+                    <div class="control-header">
+                        <span class="control-label"> θ (velocidade de reversão) </span>
+                        <span class="control-value" id="theta-val"> 0.00 </span>
+                    </div>
                     <input type="range" id="theta" min="-2" max="2" step="0.1" value=0>
                 </div>
                 <div class="control">
+                    <div class="control-header">
+                        <span class="control-label"> σ (volatilidade)</span>
+                        <span class="control-value" id="sigma-val"> 0.00 </span>
+                    </div>
                     <input type="range" id="sigma" min="-2" max="2" step="0.1" value=0>
                 </div>
                 <div class="control">
+                    <div class="control-header">
+                        <span class="control-label"> X_0 (Valor inicial.) </span>
+                        <span class="control-value" id="x0-val"> 0.00 </span>
+                    </div>
                     <input type="range" id="x0" min="-2" max="2" step="0.1" value=0>
                 </div>
                 <div class="control">
-                    <input type="range" id="val-ntraj" min="-2" max="2" step="0.1" value=0>
+                    <div class="control-header">
+                        <span class="control-label"> N (Numero de Traj.) </span>
+                        <span class="control-value" id="val-ntraj"> 0.00 </span>
+                    </div>
+                    <input type="range" id="ntraj" min="-2" max="2" step="0.1" value=0>
                 </div>
             </div>
         </div>
