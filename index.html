@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title="Pagina do Processo de Ornstein-Uhlenbeck">
+    <!---
+        Colocar algumas coisas aqui.
+        --->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Processo de Ornstein-Uhlenbeck</h1>
+        <div class="subtitulo"> dX(t) = θ(μ − X(t))dt + σ dW(t) </div>
+    </header>
+    <main>
+        <div class="layout-grid">
+        <div class="panel"> <!--- Painel de controle com os sliders para controlar os parametros --->
+                <div class="control">
+                    <input type="range" id="mu" min="-2" max="2" step="0.1" value=0>
+                </div>
+                <div class="control">
+                    <input type="range" id="theta" min="-2" max="2" step="0.1" value=0>
+                </div>
+                <div class="control">
+                    <input type="range" id="sigma" min="-2" max="2" step="0.1" value=0>
+                </div>
+                <div class="control">
+                    <input type="range" id="x0" min="-2" max="2" step="0.1" value=0>
+                </div>
+                <div class="control">
+                    <input type="range" id="val-ntraj" min="-2" max="2" step="0.1" value=0>
+                </div>
+            </div>
+        </div>
+
+        <div class="panel">
+            <div class="panel-title">Distribuição no tempo T (vs. estacionária)</div>
+            <canvas id="canvas-hist" height="180"></canvas>
+        </div>
+    </main>
+</body>
+
+
+</html>

@@ -1,0 +1,59 @@
+:root {
+    --bg:      #000000;
+    --surface: #490400;
+    --border:  #302e1e;
+    --accent:  #c9e86d;
+    --accent2: #75e86d;
+    --accent3: #6f6de8;
+
+    --text:    #dbc7c7;
+    --font-mono: 'Courier New', monospace;
+    --radius: 4px;
+    --pad: 1.2rem;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    border-bottom: 1px var(--border);
+    padding-bottom: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-mono);
+    min-height: 100vh; /*Zero ideia do que isso faz.*/
+    padding: 2rem; /*Fez o titulo e o subtitulo andarem em uma diagonal inferior direita.*/
+}
+
+h1 {
+    font-size: 1.6rem;
+    color: var(--border)
+}
+
+.subtitulo {
+    font-size: 0.7rem;
+    color: var(--surface);
+    letter-spacing: 0.08rem;
+    margin-top: 0.4rem; /*Fez o texto andar para baixo*/
+}
+
+.layout-grid {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+}
+
+
+/*Por algum motivo adicionar isso faz que a grid fique do jeito que eu queria.*/
+.panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: var(--pad);
+}
