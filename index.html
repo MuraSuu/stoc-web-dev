@@ -17,7 +17,7 @@
     </header>
     <main>
         <div class="layout-grid">
-        <div class="panel"> <!--- Painel de controle com os sliders para controlar os parametros --->
+            <div class="panel"> <!--- Painel de controle com os sliders para controlar os parametros --->
                 <div class="control">
                     <div class="control-header"> <!--- Tenho que colocar isso. Unico jeito de organizar o texto e numero em uma linha só. --->
                         <span class="control-label"> μ (média de longo prazo) </span>
@@ -53,13 +53,20 @@
                     </div>
                     <input type="range" id="ntraj" min="-2" max="2" step="0.1" value=0>
                 </div>
+                <!-- Botões de ação -->
+                <button class="btn" id="btn-simular">▶ Simular</button>
+                <button class="btn secondary" id="btn-animar">⟳ Animar</button>
+            </div>
+            
+            <div class="panel">
+                <div class="panel-title"> Trajetoria X(t) </div>
+                <canvas id="canvas-traj" height=240> </canvas>
             </div>
         </div>
-
         <div class="panel">
             <div class="panel-title">Distribuição no tempo T (vs. estacionária)</div>
             <canvas id="canvas-hist" height="180"></canvas>
-        </div>
+        </div> 
     </main>
 </body>
 
