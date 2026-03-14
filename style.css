@@ -38,7 +38,7 @@ h1 {
 }
 
 .subtitulo {
-    font-size: 0.7rem;
+    font-size: 0.95rem;
     color: var(--surface);
     letter-spacing: 0.08rem;
     margin-top: 0.4rem; /*Fez o texto andar para baixo*/
@@ -87,3 +87,17 @@ h1 {
     color: var(--muted);
     letter-spacing: 0.08em;
 }
+
+input[type="range"] {
+    cursor: pointer;
+    width: 100%;
+    accent-color: var(--accent);
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    border-radius: 2px;
+    background: #171113;
+}
+
